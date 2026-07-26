@@ -19,9 +19,16 @@ npm run start        # desenvolvimento local (hot reload)
 npm run build        # build estático em build/
 npm run serve        # servir o build localmente
 npm run typecheck    # checagem TypeScript
-npm run deploy       # build + publish (GitHub Pages)
 npm run clear        # limpar cache do Docusaurus
 ```
+
+## Deploy (GitHub Pages)
+
+Push em `main` (ou rodar o workflow manualmente) publica o site via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
+
+1. No repositório: **Settings → Pages → Build and deployment → Source: GitHub Actions**
+2. Remova qualquer Custom domain se não for usar
+3. Após o workflow verde: [annielymariah.github.io/blog-tec](https://annielymariah.github.io/blog-tec/)
 
 ## Desenvolvimento local
 
