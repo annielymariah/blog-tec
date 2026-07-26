@@ -1,0 +1,11 @@
+.footer {
+  padding: 0.85rem 0;
+  margin-top: auto;
+  border-top: none;
+  background-color: var(--surface-bg);
+}
+
+.footer__copyright {
+  font-size: 0.8rem;
+  line-height: 1.3;
+}

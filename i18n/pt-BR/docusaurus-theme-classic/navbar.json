@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "Anniely Mariah",
+    "description": "The title in the navbar"
+  },
+  "item.label.Sobre": {
+    "message": "Sobre",
+    "description": "Navbar item with label Sobre"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  }
+}

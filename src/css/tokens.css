@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Uncial+Antiqua&display=swap');
+
+:root {
+  --brand-primary: #1E5BFF;
+  --brand-primary-rgb: 30, 91, 255;
+  --brand-primary-dark: #1548E6;
+  --brand-primary-darker: #123FCC;
+  --brand-primary-darkest: #0E34A8;
+  --brand-primary-light: #3D74FF;
+  --brand-primary-lighter: #5B8BFF;
+  --brand-primary-lightest: #8AADFF;
+
+  --brand-secondary: #9BB8FF;
+  --brand-secondary-rgb: 155, 184, 255;
+
+  --font-body: 'IBM Plex Mono', monospace;
+  --font-heading: 'IBM Plex Mono', monospace;
+  --font-display: 'Uncial Antiqua', cursive;
+
+  --surface-bg: #F9FAFF;
+  --surface-elevated: #ffffff;
+  --surface-code: #e8e9ef;
+  --surface-border: #d8dae3;
+  --surface-muted: #eef0f4;
+  --surface-muted-2: #e0e2ea;
+  --surface-muted-3: #c8cad4;
+
+  --text-base: #1a1b23;
+  --text-muted: #5c5f70;
+
+  --chrome-navbar-bg: #ffffff;
+  --chrome-navbar-link: var(--text-muted);
+  --chrome-navbar-link-hover: var(--brand-primary);
+  --chrome-footer-bg: var(--surface-bg);
+  --chrome-footer-text: var(--text-muted);
+  --chrome-footer-link: var(--text-base);
+  --chrome-footer-title: var(--text-base);
+
+  --overlay-hover: rgba(var(--brand-primary-rgb), 0.06);
+  --overlay-menu-hover: rgba(var(--brand-primary-rgb), 0.05);
+  --overlay-menu-active: rgba(var(--brand-primary-rgb), 0.08);
+  --overlay-code-line: rgba(var(--brand-primary-rgb), 0.08);
+
+  --navbar-height: 4rem;
+  --navbar-padding-x: 1.25rem;
+  --navbar-icon-size: 1.15rem;
+}
+
+[data-theme='dark'] {
+  --brand-primary: #6B9AFF;
+  --brand-primary-rgb: 107, 154, 255;
+  --brand-primary-dark: #4D82FF;
+  --brand-primary-darker: #3D74FF;
+  --brand-primary-darkest: #1E5BFF;
+  --brand-primary-light: #8AADFF;
+  --brand-primary-lighter: #A8C4FF;
+  --brand-primary-lightest: #C5D8FF;
+
+  --brand-secondary: #5A6478;
+  --brand-secondary-rgb: 90, 100, 120;
+
+  --surface-bg: #0e0f14;
+  --surface-elevated: #171822;
+  --surface-code: #222433;
+  --surface-border: #2a2c3a;
+  --surface-muted: #1c1e2a;
+  --surface-muted-2: #2a2c3a;
+  --surface-muted-3: #3d4054;
+
+  --text-base: #e8e9ef;
+  --text-muted: #9a9db0;
+
+  --chrome-navbar-bg: #171822;
+  --chrome-navbar-link: var(--text-muted);
+  --chrome-navbar-link-hover: var(--brand-primary-lightest);
+  --chrome-footer-bg: var(--surface-bg);
+  --chrome-footer-text: var(--text-muted);
+  --chrome-footer-link: var(--text-base);
+  --chrome-footer-title: var(--text-base);
+
+  --overlay-hover: rgba(var(--brand-primary-rgb), 0.12);
+  --overlay-menu-hover: rgba(var(--brand-primary-rgb), 0.1);
+  --overlay-menu-active: rgba(var(--brand-primary-rgb), 0.18);
+  --overlay-code-line: rgba(var(--brand-primary-rgb), 0.2);
+}

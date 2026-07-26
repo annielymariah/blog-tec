@@ -1,0 +1,68 @@
+.searchItem {
+  display: flex;
+  align-items: center;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  position: relative;
+  min-width: 16rem;
+  max-width: 22rem;
+}
+
+.searchMobile {
+  display: flex;
+  width: 100%;
+  margin: 0.35rem 0 0.75rem;
+  padding: 0 0.5rem;
+}
+
+.input {
+  width: 100%;
+  height: 2.25rem;
+  padding: 0 3.75rem 0 0.9rem;
+  border: 1px solid var(--surface-border);
+  border-radius: 6px;
+  background: var(--surface-muted);
+  color: var(--text-base);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.searchMobile .input {
+  padding-right: 0.9rem;
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.input:focus {
+  border-color: var(--brand-primary);
+}
+
+.kbd {
+  position: absolute;
+  right: 0.55rem;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 0.15rem 0.4rem;
+  border: 1px solid var(--surface-border);
+  border-radius: 6px;
+  box-shadow: none;
+  background: var(--surface-elevated);
+  color: var(--text-muted);
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  line-height: 1.2;
+  pointer-events: none;
+}
+
+@media (max-width: 996px) {
+  .searchItem {
+    display: none;
+  }
+}

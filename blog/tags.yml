@@ -1,0 +1,69 @@
+frontend:
+  label: Frontend
+  permalink: /frontend
+  description: Interface, HTML, CSS, JavaScript e experiência do usuário.
+
+backend:
+  label: Backend
+  permalink: /backend
+  description: APIs, servidores, bancos de dados e lógica de aplicação.
+
+javascript:
+  label: JavaScript
+  permalink: /javascript
+  description: Linguagem, ecossistema e boas práticas em JS.
+
+typescript:
+  label: TypeScript
+  permalink: /typescript
+  description: Tipagem estática, padrões e produtividade com TypeScript.
+
+react:
+  label: React
+  permalink: /react
+  description: Componentes, hooks, estado e o ecossistema React.
+
+nodejs:
+  label: Node.js
+  permalink: /nodejs
+  description: JavaScript no servidor, ferramentas e runtime Node.
+
+carreira:
+  label: Carreira
+  permalink: /carreira
+  description: Aprendizado, trajetória profissional e desenvolvimento pessoal.
+
+anotacoes:
+  label: Anotações
+  permalink: /anotacoes
+  description: Notas de estudo, resumos e registros do dia a dia técnico.
+
+tutoriais:
+  label: Tutoriais
+  permalink: /tutoriais
+  description: Passo a passo práticos para aprender e aplicar.
+
+ferramentas:
+  label: Ferramentas
+  permalink: /ferramentas
+  description: Editores, CLIs, produtividade e setup de desenvolvimento.
+
+web:
+  label: Web
+  permalink: /web
+  description: Fundamentos da web, HTTP, acessibilidade e performance.
+
+opensource:
+  label: Open Source
+  permalink: /opensource
+  description: Projetos, contribuições e cultura open source.
+
+devlog:
+  label: Devlog
+  permalink: /devlog
+  description: Diário de desenvolvimento e bastidores de projetos.
+
+criatividade:
+  label: Criatividade
+  permalink: /criatividade
+  description: Escrita, desenho, música e o lado criativo na tech.

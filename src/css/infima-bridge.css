@@ -1,0 +1,46 @@
+:root,
+[data-theme='dark'] {
+  --ifm-font-family-base: var(--font-body);
+  --ifm-font-family-monospace: var(--font-body);
+
+  --ifm-color-primary: var(--brand-primary);
+  --ifm-color-primary-dark: var(--brand-primary-dark);
+  --ifm-color-primary-darker: var(--brand-primary-darker);
+  --ifm-color-primary-darkest: var(--brand-primary-darkest);
+  --ifm-color-primary-light: var(--brand-primary-light);
+  --ifm-color-primary-lighter: var(--brand-primary-lighter);
+  --ifm-color-primary-lightest: var(--brand-primary-lightest);
+
+  --ifm-background-color: var(--surface-bg);
+  --ifm-background-surface-color: var(--surface-elevated);
+  --ifm-font-color-base: var(--text-base);
+  --ifm-font-color-secondary: var(--text-muted);
+
+  --ifm-navbar-background-color: var(--chrome-navbar-bg);
+  --ifm-navbar-height: var(--navbar-height);
+  --ifm-navbar-padding-horizontal: var(--navbar-padding-x);
+  --ifm-navbar-shadow: none;
+  --ifm-navbar-link-color: var(--chrome-navbar-link);
+  --ifm-navbar-link-hover-color: var(--chrome-navbar-link-hover);
+
+  --ifm-footer-background-color: var(--chrome-footer-bg);
+  --ifm-footer-color: var(--chrome-footer-text);
+  --ifm-footer-link-color: var(--chrome-footer-link);
+  --ifm-footer-title-color: var(--chrome-footer-title);
+
+  --ifm-card-background-color: var(--surface-elevated);
+  --ifm-code-background: var(--surface-code);
+  --ifm-toc-border-color: var(--surface-border);
+  --ifm-hr-background-color: var(--surface-border);
+
+  --ifm-color-emphasis-100: var(--surface-muted);
+  --ifm-color-emphasis-200: var(--surface-muted-2);
+  --ifm-color-emphasis-300: var(--surface-muted-3);
+
+  --ifm-hover-overlay: var(--overlay-hover);
+  --ifm-menu-color-background-hover: var(--overlay-menu-hover);
+  --ifm-menu-color-background-active: var(--overlay-menu-active);
+
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: var(--overlay-code-line);
+}
