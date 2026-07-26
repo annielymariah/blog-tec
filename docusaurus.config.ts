@@ -60,8 +60,8 @@ const config: Config = {
       title: 'Anniely Mariah',
       items: [
         {to: '/sobre', label: 'Sobre', position: 'left'},
-        {to: '/tags', label: 'Tags', position: 'left'},
-        {to: '/archive', label: 'Arquivo', position: 'left'},
+        // {to: '/tags', label: 'Tags', position: 'left'},
+        // {to: '/archive', label: 'Arquivo', position: 'left'},
         {
           href: 'https://github.com/annielymariah',
           label: 'GitHub',
