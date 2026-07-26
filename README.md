@@ -1,6 +1,6 @@
 # blog-tec
 
-Blog técnico pessoal de [Anniely Mariah](https://annielymariah.com), feito com [Docusaurus](https://docusaurus.io/) 3.
+Blog técnico pessoal de [Anniely Mariah](https://annielymariah.github.io/blog-tec/), feito com [Docusaurus](https://docusaurus.io/) 3.
 
 - Idioma padrão: `pt-BR`
 - O blog é a home (`routeBasePath: '/'`)
@@ -83,18 +83,3 @@ Convenção: **código** (componentes, pastas, CSS modules) em inglês; **UI e c
 
 O fundo PixelBlast é montado uma vez em [`src/theme/Root.tsx`](src/theme/Root.tsx).
 
-## Deploy
-
-Site de produção: [annielymariah.com](https://annielymariah.com)
-
-Com GitHub Pages (branch `gh-pages`):
-
-```bash
-# SSH
-USE_SSH=true npm run deploy
-
-# HTTPS
-GIT_USER=annielymariah npm run deploy
-```
-
-`organizationName` / `projectName` em `docusaurus.config.ts` apontam para o repositório GitHub usado no deploy.

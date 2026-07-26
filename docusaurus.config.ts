@@ -11,8 +11,8 @@ const config: Config = {
     v4: true,
   },
 
-  url: 'https://annielymariah.com',
-  baseUrl: '/',
+  url: 'https://annielymariah.github.io',
+  baseUrl: '/blog-tec/',
 
   organizationName: 'annielymariah',
   projectName: 'blog-tec',
