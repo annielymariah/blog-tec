@@ -67,3 +67,8 @@ criatividade:
   label: Criatividade
   permalink: /criatividade
   description: Escrita, desenho, música e o lado criativo na tech.
+
+inteligencia artificial:
+  label: Inteligência Artificial
+  permalink: /inteligencia-artificial
+  description: Modelos, agentes, LLMs e aplicações práticas de IA.

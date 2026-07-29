@@ -1,0 +1,63 @@
+---
+slug: ai-agents
+title: Agentes Inteligentes
+authors: [annielymariah]
+tags: [inteligencia artificial]
+emphasis: false
+---
+
+É interessante a ironia das coisas: para quem não sabe, eu não sou a pessoa que tem esse grande interesse na área de IA como um todo.
+Sempre tive certo receio devido ao meu gosto em relação a desenhos e arte, e constantemente me pego repudiando esse tipo de tecnologia.
+Contudo, é inegável o impacto positivo da IA quanto à melhoria em produções de caráter repetitivo, padronização e otimização de fluxos.
+É por meio desta — e também pelo fato de precisar entender melhor estes conceitos para passar na cadeira em que me encontro na universidade — que vejo a necessidade de entender e escrever, como publicação aqui, o que de fato são esses tais "Agentes Inteligentes", um conceito prévio à Inteligência Artificial.
+
+## O que é um Agente Inteligente?
+
+Por definição, um agente é qualquer coisa que seja capaz de perceber o seu ambiente através de sensores, agindo por meio de atuadores para alcançar um objetivo previamente definido com ações autônomas.
+Seu fluxo é cíclico e simplório: o agente ativa seu sensor e recebe dados do ambiente para realizar uma ação; posterior a isso, a ação atinge o ambiente alterando-o ou não de alguma maneira; assim, o agente verifica novamente e processa em si um novo resultado.
+
+O agente necessita processar os sinais provenientes dos sensores, levando em consideração uma regra estabelecida, seja ela fixa ou mutável, para efetuar sobre o ambiente alguma ação que possa ser caracterizada como inteligente.
+
+Um agente inteligente, portanto, será considerado como tal ao alcançar o que podemos compreender por "atingir a coisa certa", que permitirá que ele esteja mais próximo de alcançar o sucesso que, consequentemente, seria concluir seu objetivo.
+Entretanto, como podemos determinar quando ele obteve esse sucesso? É por meio deste que chegamos ao denominado de Medida de Desempenho.
+
+### Medida de Desempenho (MD)
+
+Em curtas palavras, são todos os critérios necessários para medir o sucesso de um comportamento de um agente. São métricas quanti-qualitativas usadas para avaliar a eficácia de um processo, que, nesse contexto, remete a tal taxa de sucesso do agente.
+Algoritmos como *Q-Learning*, *Deep Q-Networks*, *A-Estrela*, *Minimax* ou até mais simplórios como o *Success Rate* são bons exemplos de formas de medida.
+Ou seja, a relação seria como medir o tempo de execução de uma IA para padronização de um código com relação à quantidade de linhas alteradas, resultando em porcentagens de desempenho.
+
+## Formas de Agir de um Agente
+
+Quanto à lógica de ações de um agente, existem diversas maneiras/conceitos de definir tal estruturação.
+
+#### Agente Racional
+
+Para eles, o algoritmo deve determinar se sua ação maximizará a sua MD, baseando-se nas evidências coletadas no seu ciclo de percepção.
+Eles devem executar essas ações de forma a armazenar e aprender com elas — modificar seu comportamento dependendo do resultado — conforme o tempo de execução.
+Para atingir a racionalidade ideal — ou seja, escolher a ação que se espera que maximize sua medida de desempenho, dado o que ele já percebeu e o que já sabe — esse tipo de agente deverá se atentar a 4 fatores, como: MD; Conhecimento sobre o ambiente inserido; Possíveis ações a realizar; Histórico de percepções obtido.
+
+#### Agentes Autônomos
+
+Ademais, um agente racional — no mundo ideal — também deve ser autônomo, pois, como dito por minha querida docente Jannayna Filgueira: quando um agente se baseia somente no conhecimento anterior do seu projetista, ele não tem autonomia.
+Para que a autonomia exista de fato, o comportamento do agente precisa depender da sua própria experiência: ele aprende e ajusta suas ações a partir do que percebe ao longo do tempo, e não apenas do que foi embutido por quem o projetou. Vale lembrar que autonomia é uma questão de grau — um agente pode ser mais ou menos autônomo.
+
+## Função de Agente
+
+Independente de ser racional ou autônomo, todo agente pode ser descrito por uma função de agente. Ela é o mapeamento que diz que dada uma sequência de percepções, qual ação deve ser tomada. Matematicamente, entende-se como `f: P* → A`, onde `P*` é o histórico (sequência) de percepções e `A` é a ação escolhida. Ou seja, a função considera tudo o que o agente já “viu” até então para decidir o que fazer.
+
+Na prática, essa função é a descrição abstrata do comportamento. Já o programa do agente é a implementação concreta disso — o código, as regras ou o modelo que, de fato, transforma percepções em ações.
+
+## Estrutura de um Agente: PEAS
+
+Para projetar ou analisar um agente, costuma-se descrever o problema pelo modelo PEAS (*Performance, Environment, Actuators, Sensors*). Eles são quatro pilares que organizam o que o agente precisa ser e fazer.
+
+
+- Performance (Medida de Desempenho): os critérios que definem o sucesso do agente — a MD de que falamos antes.
+- Environment (Ambiente): o contexto em que o agente atua — o que existe ao redor, as regras e as condições do problema.
+- Actuators (Atuadores): os meios pelos quais o agente age sobre o ambiente — por exemplo, motores, saída de texto, comandos em um sistema.
+- Sensors (Sensores): os meios pelos quais o agente percebe o ambiente — câmeras, microfones, leituras de dados, entrada do usuário, etc.
+
+O PEAS responde: *como medir se deu certo, onde o agente está, como ele age e como ele enxerga o mundo*.
+
+É com isso que eu finalizo o que eu entendo sobre Agentes Inteligentes. Espero que seja um material sucinto que auxilie os futuros programadores que consumirem essas publicações. Foi difícil a produção desse texto, principalmente devido ao meu queridíssimo companheiro atormentar meu juízo com o meu uso de travessões — que atrevimento o dele, ainda veio me dizer "tá tão formal que parece IA".
